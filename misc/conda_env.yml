@@ -11,7 +11,7 @@ dependencies:
       - torch==2.7.1
       - torchaudio
       - torchvision
-      - torchlens
+      - torchlens==0.1.36
       - transformers==4.51.3
       - cvxpy
       - tqdm
